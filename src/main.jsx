@@ -4,7 +4,7 @@ import './index.css'
 import App from './App.jsx'
 
 const HARD_USER = 'admin'
-const HARD_PASS = 'Password123'
+const HARD_PASS = 'Password1234'
 
 const Login = ({ onSuccess }) => {
   const [username, setUsername] = useState('')
