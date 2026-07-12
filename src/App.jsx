@@ -847,10 +847,20 @@ const App = ({ onLogout }) => {
         <div className="bg-white/85 dark:bg-gradient-to-r dark:from-slate-800/90 dark:to-purple-900/50 backdrop-blur-md rounded-2xl p-4 sm:p-6 shadow-xl border border-slate-200/70 dark:border-purple-500/20 transition-colors duration-300">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
             <div>
-              <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 mb-2">
-                Air Quality Monitoring System
-              </h1>
-              <p className="text-slate-600 dark:text-slate-300 flex items-center gap-2 text-sm sm:text-base">
+              <div className="flex items-center gap-3 mb-1">
+                <div className="flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-blue-600 to-purple-600 shadow-lg flex-shrink-0">
+                  <Wind className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+                </div>
+                <div>
+                  <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 leading-tight">
+                    AeroSense
+                  </h1>
+                  <p className="text-[11px] sm:text-xs font-semibold tracking-widest uppercase text-slate-500 dark:text-slate-400">
+                    Air Quality Monitoring
+                  </p>
+                </div>
+              </div>
+              <p className="text-slate-600 dark:text-slate-300 flex items-center gap-2 text-sm sm:text-base mt-2">
                 <Activity className="w-4 h-4 text-emerald-500 dark:text-green-400 animate-pulse flex-shrink-0" />
                 Live monitoring &bull; {filteredData.length.toLocaleString()} data points
               </p>
